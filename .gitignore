@@ -1,0 +1,56 @@
+# Local Python environments and tooling
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+.coverage
+build/
+dist/
+
+# Credentials and machine-local settings
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+~$*
+
+# Model downloads and vector caches
+.cache/
+huggingface/
+.huggingface/
+hf_cache/
+model_cache/
+models/
+models--*/
+sentence_transformers/
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+pytorch_model*.bin
+
+# Local previews, recording frames, audio pieces and duplicate bundles
+output/
+.playwright-cli/
+.playwright/
+node_modules/
+rag_ml_presentation/video/work/
+*.log
+*.wav
+*.mp3
+*.webm
+*.tmp
+*.zip

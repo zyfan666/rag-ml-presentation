@@ -1,0 +1,10 @@
+streamlit>=1.46,<2
+plotly>=6,<7
+rank-bm25==0.2.2
+jieba==0.42.1
+sentence-transformers>=5.1,<6
+numpy>=1.26,<3
+pandas>=2.1,<4
+openai>=1.60,<3
+setuptools<81
+scikit-learn>=1.4,<2

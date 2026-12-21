@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EEF2F8"
+textColor = "#0F172A"
+[browser]
+gatherUsageStats = false
+[server]
+address = "127.0.0.1"
+fileWatcherType = "none"
+[client]
+toolbarMode = "minimal"
